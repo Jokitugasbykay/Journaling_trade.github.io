@@ -1,22 +1,22 @@
 {
   "version": 1,
-  "checkedAt": "2026-11-30T23:18:40.394246+00:00",
+  "checkedAt": "2026-12-01T11:57:39.115454+00:00",
   "fx": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "currency": "USD",
     "unit": 1,
-    "sell": 18466.88,
-    "buy": 18283.13,
-    "mid": 18375.005,
+    "sell": 18483.96,
+    "buy": 18300.04,
+    "mid": 18392.0,
     "source": "https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/default.aspx",
     "status": "ok",
-    "checkedAt": "2026-11-30T23:18:40.394246+00:00"
+    "checkedAt": "2026-12-01T11:57:39.115454+00:00"
   },
   "rate": {
     "date": "2026-11-18",
     "percent": 6.0,
     "source": "https://www.bi.go.id/id/statistik/indikator/bi-rate.aspx",
     "status": "ok",
-    "checkedAt": "2026-11-30T23:18:40.394246+00:00"
+    "checkedAt": "2026-12-01T11:57:39.115454+00:00"
   }
 }
