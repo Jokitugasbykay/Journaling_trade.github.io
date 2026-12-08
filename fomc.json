@@ -274,49 +274,49 @@
   "probabilities": [
     {
       "meetingDate": "2026-12-09",
-      "asOf": "2026-12-07T06:00:10.263Z",
+      "asOf": "2026-12-08T06:00:11.070Z",
       "distribution": [
         {
           "lower": 4.0,
           "upper": 4.25,
-          "probability": 98.2
+          "probability": 98.5
         },
         {
           "lower": 4.25,
           "upper": 4.5,
-          "probability": 1.8
+          "probability": 1.5
         }
       ],
       "status": "ok",
       "name": "CME FedWatch via Beansprout",
       "url": "https://growbeansprout.com/tools/fedwatch",
-      "checkedAt": "2026-12-07T23:28:44.311616+00:00"
+      "checkedAt": "2026-12-08T08:31:27.838064+00:00"
     },
     {
       "meetingDate": "2026-12-09",
-      "asOf": "2026-11-18T18:25:00+00:00",
+      "asOf": "2026-12-08T08:05:00+00:00",
       "distribution": [
         {
           "lower": 4.0,
           "upper": 4.25,
-          "probability": 97.9
+          "probability": 98.5
         },
         {
           "lower": 4.25,
           "upper": 4.5,
-          "probability": 2.1
+          "probability": 1.5
         }
       ],
-      "status": "stale",
+      "status": "ok",
       "name": "Investing.com Fed Rate Monitor",
       "url": "https://www.investing.com/central-banks/fed-rate-monitor",
-      "checkedAt": "2026-12-07T23:28:44.311616+00:00"
+      "checkedAt": "2026-12-08T08:31:27.838064+00:00"
     }
   ],
   "scheduleStatus": "ok",
-  "scheduleCheckedAt": "2026-12-07T23:28:44.311616+00:00",
+  "scheduleCheckedAt": "2026-12-08T08:31:27.838064+00:00",
   "version": 1,
-  "checkedAt": "2026-12-07T23:28:44.311616+00:00",
+  "checkedAt": "2026-12-08T08:31:27.838064+00:00",
   "scheduleSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "currentTarget": {
     "lower": 3.75,
