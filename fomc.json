@@ -238,7 +238,7 @@
     {
       "date": "2027-03-17",
       "decisionAt": "2027-03-17T18:00:00+00:00",
-      "hasProjections": false
+      "hasProjections": true
     },
     {
       "date": "2027-04-28",
@@ -248,7 +248,7 @@
     {
       "date": "2027-06-09",
       "decisionAt": "2027-06-09T18:00:00+00:00",
-      "hasProjections": false
+      "hasProjections": true
     },
     {
       "date": "2027-07-28",
@@ -258,7 +258,7 @@
     {
       "date": "2027-09-15",
       "decisionAt": "2027-09-15T18:00:00+00:00",
-      "hasProjections": false
+      "hasProjections": true
     },
     {
       "date": "2027-10-27",
@@ -268,7 +268,7 @@
     {
       "date": "2027-11-17",
       "decisionAt": "2027-11-17T19:00:00+00:00",
-      "hasProjections": false
+      "hasProjections": true
     }
   ],
   "probabilities": [
@@ -290,11 +290,11 @@
       "status": "ok",
       "name": "CME FedWatch via Beansprout",
       "url": "https://growbeansprout.com/tools/fedwatch",
-      "checkedAt": "2026-12-10T08:12:07.170409+00:00"
+      "checkedAt": "2026-12-11T01:33:17.475716+00:00"
     },
     {
       "meetingDate": "2027-01-27",
-      "asOf": "2026-12-10T07:45:00+00:00",
+      "asOf": "2026-12-11T01:05:00+00:00",
       "distribution": [
         {
           "lower": 4.0,
@@ -310,13 +310,13 @@
       "status": "ok",
       "name": "Investing.com Fed Rate Monitor",
       "url": "https://www.investing.com/central-banks/fed-rate-monitor",
-      "checkedAt": "2026-12-10T08:12:07.170409+00:00"
+      "checkedAt": "2026-12-11T01:33:17.475716+00:00"
     }
   ],
   "scheduleStatus": "ok",
-  "scheduleCheckedAt": "2026-12-10T08:12:07.170409+00:00",
+  "scheduleCheckedAt": "2026-12-11T01:33:17.475716+00:00",
   "version": 1,
-  "checkedAt": "2026-12-10T08:12:07.170409+00:00",
+  "checkedAt": "2026-12-11T01:33:17.475716+00:00",
   "scheduleSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "currentTarget": {
     "lower": 4.0,
