@@ -274,7 +274,7 @@
   "probabilities": [
     {
       "meetingDate": "2027-01-27",
-      "asOf": "2026-12-13T06:00:10.467Z",
+      "asOf": "2026-12-14T06:00:10.886Z",
       "distribution": [
         {
           "lower": 4.0,
@@ -290,7 +290,7 @@
       "status": "ok",
       "name": "CME FedWatch via Beansprout",
       "url": "https://growbeansprout.com/tools/fedwatch",
-      "checkedAt": "2026-12-14T04:56:42.389426+00:00"
+      "checkedAt": "2026-12-14T22:14:14.526383+00:00"
     },
     {
       "meetingDate": "2027-01-27",
@@ -307,16 +307,16 @@
           "probability": 83.5
         }
       ],
-      "status": "ok",
+      "status": "stale",
       "name": "Investing.com Fed Rate Monitor",
       "url": "https://www.investing.com/central-banks/fed-rate-monitor",
-      "checkedAt": "2026-12-14T04:56:42.389426+00:00"
+      "checkedAt": "2026-12-14T22:14:14.526383+00:00"
     }
   ],
   "scheduleStatus": "ok",
-  "scheduleCheckedAt": "2026-12-14T04:56:42.389426+00:00",
+  "scheduleCheckedAt": "2026-12-14T22:14:14.526383+00:00",
   "version": 1,
-  "checkedAt": "2026-12-14T04:56:42.389426+00:00",
+  "checkedAt": "2026-12-14T22:14:14.526383+00:00",
   "scheduleSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "currentTarget": {
     "lower": 4.0,
