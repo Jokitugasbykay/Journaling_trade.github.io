@@ -9115,6 +9115,34 @@
    "source": "https://www.forexfactory.com/calendar?day=dec18.2026#detail=148787"
   },
   {
+   "id": "563210",
+   "tgl": "2026-12-19",
+   "jam": "18:00",
+   "neg": "GBP",
+   "countryCode": "UK",
+   "nama": "CBI Distributive Trades Survey",
+   "dmp": 1,
+   "akt": "",
+   "prk": "",
+   "sbl": "9",
+   "cat": "",
+   "source": "https://www.investing.com/economic-calendar/"
+  },
+  {
+   "id": "563021",
+   "tgl": "2026-12-19",
+   "jam": "18:00",
+   "neg": "GBP",
+   "countryCode": "UK",
+   "nama": "CBI Industrial Trends Orders",
+   "dmp": 1,
+   "akt": "",
+   "prk": "",
+   "sbl": "-12",
+   "cat": "",
+   "source": "https://www.investing.com/economic-calendar/"
+  },
+  {
    "id": "ff-150136",
    "tgl": "2026-12-21",
    "jam": "08:00",
@@ -9986,7 +10014,7 @@
  "updated": "2026-12-02T10:37:31.904722+00:00",
  "source": "https://www.forexfactory.com/calendar?month=dec.2026",
  "status": "stale",
- "checkedAt": "2026-12-19T01:37:57.626183+00:00",
+ "checkedAt": "2026-12-19T06:59:13.255471+00:00",
  "coverageStart": "2026-12-01",
  "coverageEnd": "2026-12-31",
  "agenda": [
